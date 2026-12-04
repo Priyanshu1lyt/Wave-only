@@ -1,0 +1,12 @@
+name: WaterWave
+version: 1.0.0
+main: com.nothearty.waterwave.WaterWavePlugin
+api-version: '1.21'
+commands:
+  waterwave:
+    description: Control the flood
+    usage: /waterwave <on|off|status|speed|type>
+    aliases: [ww]
+permissions:
+  waterwave.use:
+    default: op
