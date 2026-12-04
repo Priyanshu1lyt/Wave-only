@@ -1,0 +1,5 @@
+enabled: true
+speed: 2        # layers per second (1-20)
+type: WATER     # WATER or LAVA
+radius: 12      # flood radius in blocks
+max-rise: 20    # max layers above the placed block
